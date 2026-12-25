@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.8.2"
   latestRelease: "v2.8.2"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T02:21:49Z
+  collectedAt: 2026-12-25T06:59:05Z
 timeline:
   created: 2026-02-06
   lastCommit: 2026-12-09
@@ -87,7 +87,7 @@ total:
   commit: 1340
 ---
 path: /home/runner/.x-repo/github.com/micasa-dev/micasa
-collectedAt: 2026-12-25T02:21:54Z
+collectedAt: 2026-12-25T06:59:11Z
 loc:
   Go:
     code: 93732
