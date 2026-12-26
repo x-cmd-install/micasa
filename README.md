@@ -48,12 +48,12 @@ Total: **98,769** lines of code across **367** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 6 | 5 | 0 | 0 | 11 |
-| last60d | 2026-10-26 | 0 | 35 | 5 | 0 | 0 | 36 |
-| 90d | 2026-09-26 | 2 | 49 | 5 | 1 | 0 | 52 |
-| last180d | 2026-06-28 | 2 | 57 | 5 | 2 | 2 | 60 |
-| 360d | 2025-12-30 | 100 | 553 | 5 | 434 | 49 | 1340 |
-| last720d | 2025-01-04 | 100 | 553 | 5 | 434 | 49 | 1340 |
+| 30d | 2026-11-26 | 0 | 6 | 5 | 0 | 0 | 11 |
+| last60d | 2026-10-27 | 0 | 33 | 5 | 0 | 0 | 36 |
+| 90d | 2026-09-27 | 2 | 49 | 5 | 1 | 0 | 52 |
+| last180d | 2026-06-29 | 2 | 57 | 5 | 2 | 2 | 60 |
+| 360d | 2025-12-31 | 100 | 553 | 5 | 434 | 49 | 1340 |
+| last720d | 2025-01-05 | 100 | 553 | 5 | 434 | 49 | 1340 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for micasa lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:59:36Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:44:15Z._
