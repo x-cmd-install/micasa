@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 638,
       "digest": "sha256:535b9eec3ac72100e63703e3641f5246bf1adb311b50dbcf6d63d30042f3e788",
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2026-10-25T12:22:15Z",
       "updated_at": "2026-10-25T12:22:15Z",
       "browser_download_url": "https://github.com/micasa-dev/micasa/releases/download/v2.8.2/checksums.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 39972392,
       "digest": "sha256:1bc144d428096e905818ead43616007c059c0a717a1f8ddc1039c79c42d9d229",
-      "download_count": 73,
+      "download_count": 76,
       "created_at": "2026-10-25T12:22:10Z",
       "updated_at": "2026-10-25T12:22:14Z",
       "browser_download_url": "https://github.com/micasa-dev/micasa/releases/download/v2.8.2/micasa_linux_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 40343183,
       "digest": "sha256:040d7c67cd3cf421b6ef502b364f11a5fbffc7956813078247c2dd863cac852b",
-      "download_count": 140,
+      "download_count": 141,
       "created_at": "2026-10-25T12:22:14Z",
       "updated_at": "2026-10-25T12:22:16Z",
       "browser_download_url": "https://github.com/micasa-dev/micasa/releases/download/v2.8.2/micasa_windows_amd64.zip"
